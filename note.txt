@@ -1,0 +1,3 @@
+jalankan zsor2 sesuai format excel template_sap_va01_1.xlsx
+amount dalam format harus sudah include ppn
+jangan lupa manual billing
